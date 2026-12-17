@@ -1,0 +1,38 @@
+{
+  "n_complexes": 23512,
+  "n_groups": 4642,
+  "n_singleton_groups": 1648,
+  "n_rows_absent_from_interface_file": 20138,
+  "merge_relations_applied": {
+    "interface_cluster": 3007,
+    "extra_cluster": 26035,
+    "same_pdb_entry": 14059
+  },
+  "requested_shares": {
+    "train": 0.85,
+    "val": 0.1,
+    "test": 0.05
+  },
+  "actual": {
+    "train": {
+      "complexes": 19986,
+      "share": 0.85,
+      "clusters": 3940
+    },
+    "val": {
+      "complexes": 2351,
+      "share": 0.1,
+      "clusters": 467
+    },
+    "test": {
+      "complexes": 1175,
+      "share": 0.05,
+      "clusters": 235
+    }
+  },
+  "largest_cluster": 3646,
+  "holdout_pdbs": [],
+  "holdout_complexes_forced_to_test": 0,
+  "duplicate_ids_across_splits": [],
+  "clusters_straddling_splits": {}
+}

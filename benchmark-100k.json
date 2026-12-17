@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "rows": 100000,
+  "dimension": 32,
+  "queries": 30,
+  "index": "IVF_FLAT",
+  "metric": "l2",
+  "partitions": 32,
+  "probes": 8,
+  "k": 10,
+  "seed": 42,
+  "batch_size": 50000,
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "python": "3.10.14",
+  "lancedb": "0.25.3",
+  "ingest_seconds": 0.05370445782318711,
+  "index_seconds": 0.1216644998639822,
+  "ann_p50_ms": 2.472583670169115,
+  "ann_p95_ms": 3.6000561201944934,
+  "exact_p50_ms": 6.099165882915258,
+  "mean_recall_at_k": 0.8133333333333332,
+  "database_file_bytes": 27208535
+}

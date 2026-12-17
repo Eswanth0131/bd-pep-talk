@@ -1,0 +1,40 @@
+{
+  "library": ".library",
+  "embedding_version": "geom-ring-v1",
+  "trained": false,
+  "library_rows": 88,
+  "queries_with_ground_truth": 4,
+  "mean_cognate_rank": 70.0,
+  "chance_mean_rank": 44.5,
+  "recall_at": {
+    "1": 0.0,
+    "5": 0.0,
+    "10": 0.0
+  },
+  "per_query": [
+    {
+      "query_patch_id": "1UUG_A_target_27.51_2.35_38.29_patch-v1",
+      "source_id": "1UUG",
+      "cognate_rank": 37,
+      "top_hit_source": "4TQ1"
+    },
+    {
+      "query_patch_id": "3ECY_A_target_0.71_14.00_5.76_patch-v1",
+      "source_id": "3ECY",
+      "cognate_rank": 76,
+      "top_hit_source": "2GD4"
+    },
+    {
+      "query_patch_id": "3FJS_C_target_24.23_32.24_11.82_patch-v1",
+      "source_id": "3FJS",
+      "cognate_rank": 86,
+      "top_hit_source": "2Z0P"
+    },
+    {
+      "query_patch_id": "3ISM_A_target_2.91_-42.13_14.19_patch-v1",
+      "source_id": "3ISM",
+      "cognate_rank": 81,
+      "top_hit_source": "3HN6"
+    }
+  ]
+}
